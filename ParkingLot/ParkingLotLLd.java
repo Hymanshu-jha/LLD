@@ -1,3 +1,4 @@
+package ParkingLot;
 import java.util.List;
 import java.util.ArrayList;
 import java.util.Map;
@@ -258,7 +259,7 @@ class TickeGenerator {
 
 
 
-public class Main {
+public class ParkingLotLLd {
     public static void main(String[] args) {
 
     }
